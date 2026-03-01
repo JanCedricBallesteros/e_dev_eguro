@@ -1,0 +1,14 @@
+/upload/file/*
+!/upload/file/index.php
+
+/upload/csv/*
+!/upload/csv/index.php
+
+
+!/upload/files/.htaccess
+/upload/gradesheet/
+
+/upload/logs/*
+/upload/logs/summary_users.log
+/upload/logs/php-error.log
+!/upload/logs/index.php
