@@ -227,6 +227,15 @@ define('VALIDATOR_PATH', DOMAIN_PATH . '/call_func/validator.php');
 define('GLOBAL_FUNC', DOMAIN_PATH . '/call_func/global_func.php');
 define('ALERT_SESSION', DOMAIN_PATH . '/call_func/alert_session.php');
 define('FOOTER_PATH', DOMAIN_PATH . '/global/footer.php');
+
+## global path
+define('META_PATH', DOMAIN_PATH . '/global/meta_data.php');
+define('SIDEBAR_PATH', DOMAIN_PATH . '/global/sidebar.php');
+define('HEADER_PATH', DOMAIN_PATH . '/global/header.php');
+define('PAGE_HEADER_PATH', DOMAIN_PATH . '/global/page_header.php');
+define('LINK_PATH', DOMAIN_PATH . '/global/include_top.php');
+define('SCRIPT_PATH', DOMAIN_PATH . '/global/include_bottom.php');
+
 // define('MENU' , DOMAIN_PATH.'/admin/menu.php');
 define('ISLOGIN', DOMAIN_PATH . '/call_func/islogin.php');
 define('PASSWORD_HELPER', DOMAIN_PATH . '/call_func/password_helper.php');
